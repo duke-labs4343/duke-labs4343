@@ -11,6 +11,7 @@ that part. Then Grok writes the missing test, and it only counts if it fails wit
 
 [![Undoing each part of a real commit. The tests notice four of the five new methods.](https://raw.githubusercontent.com/duke-labs4343/revertest/main/docs/demo.gif)](https://github.com/duke-labs4343/revertest)
 
+- **[Try it in your browser](https://duke-labs4343.github.io/revertest/)**, on real commits. Nothing to install.
 - **[A plugin for Grok Build](https://github.com/duke-labs4343/revertest/blob/main/docs/plugin-run.md).**
   From one line, Grok went through a commit in xAI's own SDK with 45 parts, wrote a test for the gap
   that matters, and explained why three others need none.
